@@ -1358,7 +1358,29 @@
       "removed": true,
       "purged": true,
       "updatedAt": "2026-12-03T02:08:28.140Z"
+    },
+    "ov:el-0041": {
+      "zh": "钼",
+      "en": "Molybdenum",
+      "koRom": "몰리브덴",
+      "koMean": "",
+      "note": "符号 Mo，原子序数 42。",
+      "domain": "化学元素",
+      "level": "基础",
+      "images": [],
+      "updatedAt": "2026-12-03T02:45:06.674Z"
+    },
+    "ov:el-0073": {
+      "zh": "钨",
+      "en": "Tungsten",
+      "koRom": "텅스텐",
+      "koMean": "",
+      "note": "符号 W，原子序数 74。",
+      "domain": "化学元素",
+      "level": "基础",
+      "images": [],
+      "updatedAt": "2026-12-03T02:57:39.153Z"
     }
   },
-  "savedAt": "2026-12-03T02:12:53.309Z"
+  "savedAt": "2026-12-03T02:44:43.377Z"
 }
