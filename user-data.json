@@ -1418,7 +1418,29 @@
       "level": "基础",
       "images": [],
       "updatedAt": "2026-12-03T03:43:16.360Z"
+    },
+    "ov:el-0026": {
+      "zh": "钴",
+      "en": "Cobalt",
+      "koRom": "코발트",
+      "koMean": "",
+      "note": "符号 Co，原子序数 27。",
+      "domain": "化学元素",
+      "level": "基础",
+      "images": [],
+      "updatedAt": "2026-12-03T05:14:39.722Z"
+    },
+    "ov:el-0072": {
+      "zh": "钽",
+      "en": "Tantalum",
+      "koRom": "탄탈럼",
+      "koMean": "",
+      "note": "符号 Ta，原子序数 73。",
+      "domain": "化学元素",
+      "level": "基础",
+      "images": [],
+      "updatedAt": "2026-12-03T05:17:05.621Z"
     }
   },
-  "savedAt": "2026-12-03T03:42:55.844Z"
+  "savedAt": "2026-12-03T05:14:08.175Z"
 }
